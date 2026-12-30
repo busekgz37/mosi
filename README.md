@@ -1,5 +1,5 @@
 # Moşi
-
+## Proje Hakkında
 Moşi, hayvanat bahçesinde yaşayan meraklı bir zürafanın hikayesini anlatan 2D bir platform oyunudur. Moşi dışarıdaki ormanı çok merak eder ve bir gün bekçi zebra arkasını döndüğünde hayvanat bahçesinden kaçar.
 
 Oyunun temel fikri, kaçarken keşfetmek. Oyuncu zebralardan ve tuzaklardan kaçarak Moşi'yi ormanın içinde ilerletir.
