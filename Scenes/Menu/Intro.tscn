@@ -1,0 +1,79 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Menu/Intro.gd" id="intro"]
+[ext_resource type="Script" path="res://Scripts/Menu/MenuButonu.gd" id="btn"]
+[ext_resource type="Theme" uid="uid://57garld7hvbc" path="res://Assets/Menu/menu_tema.tres" id="tema"]
+[ext_resource type="Texture2D" path="res://Assets/Intro/intro_01.png" id="k1"]
+[ext_resource type="Texture2D" path="res://Assets/Intro/intro_02.png" id="k2"]
+[ext_resource type="Texture2D" path="res://Assets/Intro/intro_03.png" id="k3"]
+[ext_resource type="Texture2D" path="res://Assets/Intro/intro_04.png" id="k4"]
+[ext_resource type="Texture2D" path="res://Assets/Intro/intro_05.png" id="k5"]
+[ext_resource type="Texture2D" path="res://Assets/Intro/intro_06.png" id="k6"]
+
+[node name="Intro" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("tema")
+script = ExtResource("intro")
+kareler = Array[Texture2D]([ExtResource("k1"), ExtResource("k2"), ExtResource("k3"), ExtResource("k4"), ExtResource("k5"), ExtResource("k6")])
+
+[node name="Kare" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("k1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="EskiKare" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+visible = false
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Atla" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_top = 24.0
+offset_bottom = 90.0
+offset_left = -184.0
+offset_right = -24.0
+grow_horizontal = 0
+focus_mode = 0
+text = "Atla"
+script = ExtResource("btn")
+
+[node name="Ileri" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -90.0
+offset_bottom = -24.0
+grow_vertical = 0
+offset_left = -184.0
+offset_right = -24.0
+grow_horizontal = 0
+focus_mode = 0
+text = "İleri"
+script = ExtResource("btn")
+

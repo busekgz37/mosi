@@ -1,0 +1,226 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Menu/AnaMenu.gd" id="menu"]
+[ext_resource type="Script" path="res://Scripts/Menu/MenuButonu.gd" id="btn"]
+[ext_resource type="Theme" path="res://Assets/Menu/menu_tema.tres" id="tema"]
+[ext_resource type="Texture2D" path="res://background/Ana_Ekran_Arka_Plan.png" id="arka"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/Poppins-SemiBold.ttf" id="font"]
+
+[node name="AnaMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("tema")
+script = ExtResource("menu")
+
+[node name="ArkaPlan" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("arka")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="AnaPanel" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Kutu" type="VBoxContainer" parent="AnaPanel"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Logo" type="TextureRect" parent="AnaPanel/Kutu"]
+visible = false
+custom_minimum_size = Vector2(560, 180)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Oyna" type="Button" parent="AnaPanel/Kutu"]
+custom_minimum_size = Vector2(320, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Oyna"
+script = ExtResource("btn")
+
+[node name="Bolumler" type="Button" parent="AnaPanel/Kutu"]
+custom_minimum_size = Vector2(320, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Bölümler"
+script = ExtResource("btn")
+
+[node name="Ayarlar" type="Button" parent="AnaPanel/Kutu"]
+custom_minimum_size = Vector2(320, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Ayarlar"
+script = ExtResource("btn")
+
+[node name="Cikis" type="Button" parent="AnaPanel/Kutu"]
+custom_minimum_size = Vector2(320, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Çıkış"
+script = ExtResource("btn")
+
+[node name="BolumlerPanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Kutu" type="VBoxContainer" parent="BolumlerPanel"]
+layout_mode = 2
+theme_override_constants/separation = 26
+
+[node name="Baslik" type="Label" parent="BolumlerPanel/Kutu"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.87, 0.36, 0.09, 1)
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("font")
+theme_override_font_sizes/font_size = 38
+text = "Bölümler"
+horizontal_alignment = 1
+
+[node name="Bolumler" type="HBoxContainer" parent="BolumlerPanel/Kutu"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Geri" type="Button" parent="BolumlerPanel/Kutu"]
+custom_minimum_size = Vector2(220, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Geri"
+script = ExtResource("btn")
+
+[node name="AyarlarPanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Zemin" type="PanelContainer" parent="AyarlarPanel"]
+layout_mode = 2
+
+[node name="Kutu" type="VBoxContainer" parent="AyarlarPanel/Zemin"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Baslik" type="Label" parent="AyarlarPanel/Zemin/Kutu"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.87, 0.36, 0.09, 1)
+theme_override_fonts/font = ExtResource("font")
+theme_override_font_sizes/font_size = 38
+text = "Ayarlar"
+horizontal_alignment = 1
+
+[node name="SesSatiri" type="HBoxContainer" parent="AyarlarPanel/Zemin/Kutu"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Yazi" type="Label" parent="AyarlarPanel/Zemin/Kutu/SesSatiri"]
+layout_mode = 2
+text = "Ses"
+
+[node name="Ses" type="HSlider" parent="AyarlarPanel/Zemin/Kutu/SesSatiri"]
+custom_minimum_size = Vector2(280, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+step = 5.0
+value = 100.0
+
+[node name="Yuzde" type="Label" parent="AyarlarPanel/Zemin/Kutu/SesSatiri"]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+text = "%100"
+horizontal_alignment = 2
+
+[node name="Nasil" type="Button" parent="AyarlarPanel/Zemin/Kutu"]
+custom_minimum_size = Vector2(400, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Nasıl Oynanır"
+script = ExtResource("btn")
+
+[node name="Hikaye" type="Button" parent="AyarlarPanel/Zemin/Kutu"]
+custom_minimum_size = Vector2(400, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Hikayeyi İzle"
+script = ExtResource("btn")
+
+[node name="Sifirla" type="Button" parent="AyarlarPanel/Zemin/Kutu"]
+custom_minimum_size = Vector2(400, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "İlerlemeyi Sıfırla"
+script = ExtResource("btn")
+
+[node name="Geri" type="Button" parent="AyarlarPanel/Zemin/Kutu"]
+custom_minimum_size = Vector2(400, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Geri"
+script = ExtResource("btn")
+
+[node name="NasilPanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Zemin" type="PanelContainer" parent="NasilPanel"]
+layout_mode = 2
+
+[node name="Kutu" type="VBoxContainer" parent="NasilPanel/Zemin"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Baslik" type="Label" parent="NasilPanel/Zemin/Kutu"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.87, 0.36, 0.09, 1)
+theme_override_fonts/font = ExtResource("font")
+theme_override_font_sizes/font_size = 38
+text = "Nasıl Oynanır"
+horizontal_alignment = 1
+
+[node name="Yazi" type="Label" parent="NasilPanel/Zemin/Kutu"]
+layout_mode = 2
+theme_override_constants/line_spacing = 8
+text = "Sağ / sol ok tuşları:  Hareket et
+Boşluk:  Zıpla, havadayken bir daha basarsan çift zıplarsın
+Esc:  Oyunu durdur
+
+Bütün marulları toplamadan kapı açılmaz.
+Zebraya çarpma, üstüne zıplayarak yen.
+Diken, çark, su ve lava değme."
+
+[node name="Geri" type="Button" parent="NasilPanel/Zemin/Kutu"]
+custom_minimum_size = Vector2(220, 66)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Geri"
+script = ExtResource("btn")
+
