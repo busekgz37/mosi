@@ -67,7 +67,7 @@ Giriş sahnesinden bir kare:
 3. Godot'yu açın, **Import** butonuna basıp klasördeki `project.godot` dosyasını seçin.
 4. Proje açılınca sağ üstteki oynat butonuna ya da **F5**'e (Mac'te **Cmd + B**) basın.
 
-Oyunu kurmadan oynamak için: *itch.io linki buraya eklenecek*
+Oyunu kurmadan oynamak için: https://buseekgz.itch.io/mosi
 
 ## Teknolojiler
 
